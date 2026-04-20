@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>樊珍秀 - 个人主页</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">📚 樊珍秀</a>
+            <ul class="nav-links">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#courses">我的课程</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <header class="hero" id="about">
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <div class="avatar">
+                <div class="avatar-placeholder">樊</div>
+            </div>
+            <h1 class="hero-title">樊珍秀</h1>
+            <p class="hero-subtitle">商务数据分析与应用</p>
+            <p class="hero-school">
+                <span class="school-badge">🎓</span>
+                广东科学技术职业学院 · 商学院
+            </p>
+            <div class="hero-tags">
+                <span class="tag">Python</span>
+                <span class="tag">数据分析</span>
+                <span class="tag">数据采集</span>
+                <span class="tag">供应链</span>
+                <span class="tag">数据库</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下滚动</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- 课程区域 -->
+    <main>
+        <section class="courses-section" id="courses">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">我的课程</h2>
+                    <p class="section-desc">专业课程学习记录与笔记，持续更新中...</p>
+                </div>
+
+                <div class="courses-grid">
+
+                    <!-- 课程卡片 1: Python基础 -->
+                    <div class="course-card" data-course="python">
+                        <div class="card-icon python-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+                                <path d="M8 12l3 3 5-6"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Python 基础</h3>
+                            <p class="card-desc">学习 Python 编程语言基础语法、数据结构、函数、面向对象编程等核心知识。</p>
+                            <div class="card-meta">
+                                <span class="meta-item">🐍 编程语言</span>
+                                <span class="meta-item">⭐ 核心课程</span>
+                            </div>
+                            <div class="card-topics">
+                                <span class="topic-tag">变量与数据类型</span>
+                                <span class="topic-tag">流程控制</span>
+                                <span class="topic-tag">函数</span>
+                                <span class="topic-tag">面向对象</span>
+                                <span class="topic-tag">文件操作</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-status status-progress">学习中</span>
+                            <button class="card-btn" onclick="toggleDetail('python')">
+                                查看详情
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="card-detail" id="detail-python">
+                            <div class="detail-placeholder">
+                                <p>📝 课程笔记与学习内容待补充...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课程卡片 2: 数据分析技术 -->
+                    <div class="course-card" data-course="data-analysis">
+                        <div class="card-icon analysis-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="12" width="4" height="9" rx="1"/>
+                                <rect x="10" y="7" width="4" height="14" rx="1"/>
+                                <rect x="17" y="3" width="4" height="18" rx="1"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">数据分析技术</h3>
+                            <p class="card-desc">掌握数据分析的基本方法与流程，学习使用专业工具进行数据清洗、可视化与建模。</p>
+                            <div class="card-meta">
+                                <span class="meta-item">📊 数据分析</span>
+                                <span class="meta-item">⭐ 核心课程</span>
+                            </div>
+                            <div class="card-topics">
+                                <span class="topic-tag">数据清洗</span>
+                                <span class="topic-tag">统计分析</span>
+                                <span class="topic-tag">数据可视化</span>
+                                <span class="topic-tag">Pandas</span>
+                                <span class="topic-tag">Matplotlib</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-status status-progress">学习中</span>
+                            <button class="card-btn" onclick="toggleDetail('data-analysis')">
+                                查看详情
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="card-detail" id="detail-data-analysis">
+                            <div class="detail-placeholder">
+                                <p>📝 课程笔记与学习内容待补充...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课程卡片 3: 数据采集与处理 -->
+                    <div class="course-card" data-course="data-collection">
+                        <div class="card-icon collection-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">数据采集与处理</h3>
+                            <p class="card-desc">学习网络爬虫技术、API 数据获取、数据清洗与预处理等实用技能。</p>
+                            <div class="card-meta">
+                                <span class="meta-item">🌐 数据采集</span>
+                                <span class="meta-item">⭐ 实践课程</span>
+                            </div>
+                            <div class="card-topics">
+                                <span class="topic-tag">网络爬虫</span>
+                                <span class="topic-tag">API调用</span>
+                                <span class="topic-tag">数据清洗</span>
+                                <span class="topic-tag">正则表达式</span>
+                                <span class="topic-tag">JSON/XML</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-status status-progress">学习中</span>
+                            <button class="card-btn" onclick="toggleDetail('data-collection')">
+                                查看详情
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="card-detail" id="detail-data-collection">
+                            <div class="detail-placeholder">
+                                <p>📝 课程笔记与学习内容待补充...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课程卡片 4: 供应链数据分析 -->
+                    <div class="course-card" data-course="supply-chain">
+                        <div class="card-icon supply-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M3 15h4v4H3zM10 7h4v12h-4zM17 11h4v8h-4z"/>
+                                <path d="M7 15h3M14 7h3M21 11"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">供应链数据分析</h3>
+                            <p class="card-desc">运用数据分析方法优化供应链管理，涵盖采购、库存、物流等环节的数据分析。</p>
+                            <div class="card-meta">
+                                <span class="meta-item">🔗 供应链</span>
+                                <span class="meta-item">⭐ 专业课程</span>
+                            </div>
+                            <div class="card-topics">
+                                <span class="topic-tag">采购分析</span>
+                                <span class="topic-tag">库存管理</span>
+                                <span class="topic-tag">物流优化</span>
+                                <span class="topic-tag">需求预测</span>
+                                <span class="topic-tag">成本分析</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-status status-progress">学习中</span>
+                            <button class="card-btn" onclick="toggleDetail('supply-chain')">
+                                查看详情
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="card-detail" id="detail-supply-chain">
+                            <div class="detail-placeholder">
+                                <p>📝 课程笔记与学习内容待补充...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课程卡片 5: 数据库原理与应用 -->
+                    <div class="course-card" data-course="database">
+                        <div class="card-icon db-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                                <path d="M21 12c0 1.66-4.03 3-9 3s-9-1.34-9-3"/>
+                                <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">数据库原理与应用</h3>
+                            <p class="card-desc">学习关系型数据库原理、SQL 语言、数据库设计与优化等知识。</p>
+                            <div class="card-meta">
+                                <span class="meta-item">🗄️ 数据库</span>
+                                <span class="meta-item">⭐ 核心课程</span>
+                            </div>
+                            <div class="card-topics">
+                                <span class="topic-tag">SQL</span>
+                                <span class="topic-tag">MySQL</span>
+                                <span class="topic-tag">数据库设计</span>
+                                <span class="topic-tag">索引优化</span>
+                                <span class="topic-tag">事务管理</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-status status-progress">学习中</span>
+                            <button class="card-btn" onclick="toggleDetail('database')">
+                                查看详情
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="card-detail" id="detail-database">
+                            <div class="detail-placeholder">
+                                <p>📝 课程笔记与学习内容待补充...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 更多课程 - 占位卡片 -->
+                    <div class="course-card card-more">
+                        <div class="card-icon more-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 8v8M8 12h8"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">更多课程</h3>
+                            <p class="card-desc">持续学习中，更多课程内容即将上线...</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">联系方式</h2>
+                    <p class="section-desc">欢迎交流学习心得与合作机会</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>邮箱</h3>
+                        <p>待补充</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">💬</div>
+                        <h3>微信</h3>
+                        <p>待补充</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🐙</div>
+                        <h3>GitHub</h3>
+                        <p>待补充</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>© 2025 樊珍秀 · 广东科学技术职业学院 · 商务数据分析与应用</p>
+            <p class="footer-sub">使用 ❤️ 构建 · 部署于 Cloudflare Pages</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
